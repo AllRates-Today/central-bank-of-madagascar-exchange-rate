@@ -32,29 +32,29 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Central Bank of Madagascar (BFM) — 19 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by Central Bank of Madagascar (BFM) — 19 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | MGA | reference | 3055.87 |
-| CAD | MGA | reference | 3218.73 |
-| CHF | MGA | reference | 5493.43 |
-| CNY | MGA | reference | 688.92 |
-| DJF | MGA | reference | 25.74 |
-| DKK | MGA | reference | 672.35 |
-| EUR | MGA | reference | 4957.95 |
-| GBP | MGA | reference | 6015.94 |
-| HKD | MGA | reference | 585.61 |
-| INR | MGA | reference | 49.3 |
+| AUD | MGA | reference | 3033.68 |
+| CAD | MGA | reference | 3214.47 |
+| CHF | MGA | reference | 5473.45 |
+| CNY | MGA | reference | 690.05 |
+| DJF | MGA | reference | 25.78 |
+| DKK | MGA | reference | 669.92 |
+| EUR | MGA | reference | 4958.03 |
+| GBP | MGA | reference | 5998.05 |
+| HKD | MGA | reference | 586.18 |
+| INR | MGA | reference | 49.73 |
 | JPY | MGA | reference | 28.76 |
-| MUR | MGA | reference | 97.85 |
-| NOK | MGA | reference | 470.5 |
-| NZD | MGA | reference | 2514.47 |
-| SEK | MGA | reference | 448.46 |
-| SGD | MGA | reference | 3554.66 |
-| USD | MGA | reference | 4584.27 |
-| XDR | MGA | reference | 6150.91 |
-| ZAR | MGA | reference | 263.9 |
+| MUR | MGA | reference | 97.49 |
+| NOK | MGA | reference | 466.5 |
+| NZD | MGA | reference | 2496.59 |
+| SEK | MGA | reference | 445.69 |
+| SGD | MGA | reference | 3555.69 |
+| USD | MGA | reference | 4590.58 |
+| XDR | MGA | reference | 6159.38 |
+| ZAR | MGA | reference | 263 |
 
 </details>
 
